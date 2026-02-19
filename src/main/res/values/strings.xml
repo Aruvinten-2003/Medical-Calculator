@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MedicalCalculator</string>
+    <string name="title_main">Medical Calculator</string>
+    <string name="weight_placeholder">Patient Weight</string>
+    <string name="label_rad_lb_to_kilo">Convert Pound To Kilogram</string>
+    <string name="label_rad_kilo_to_lb">Convert Kilogram To Pound</string>
+    <string name="button_convert">Convert patient Weight</string>
+    <string name="result_label">Result</string>
+</resources>
